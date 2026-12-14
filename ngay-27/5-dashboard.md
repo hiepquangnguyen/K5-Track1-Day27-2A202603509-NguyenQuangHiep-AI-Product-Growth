@@ -12,7 +12,7 @@ Cách làm: [docs/07](../docs/07-tram-5-cong-va-dashboard.md). Đã commit `3-th
 | Tầng | id | Chỉ số | Hiện | Xanh / Vàng / Đỏ | Nguồn | Báo trước cho | Màu |
 |---|---|---|---|---|---|---|---|
 | BÁO SỚM | L1 | Thời gian tới giá trị đầu tiên (TTFV) | Giả định: 34 ngày (tuần 3: 32, tuần 4: 34; 6 trung tâm mới) | Xanh ≤ 15 ngày · Vàng 16-30 ngày · Đỏ > 30 ngày | TỰ TÍNH | O1 · 4-8 tuần | ĐỎ |
-| BÁO SỚM | L2 | Chi phí AI mỗi bài chấm | Giả định: 1.941 đ/bài (791 gọi AI + 900 kiểm tra + 250 hạ tầng) | Xanh ≤ 1.760 đ/bài · Vàng 1.761-2.084 đ/bài · Đỏ > 2.084 đ/bài | TỰ TÍNH | G1 · 2-4 tuần | VÀNG |
+| BÁO SỚM | L2 | Chi phí AI mỗi bài chấm | Giả định: 1.941 đ/bài (791 gọi AI + 900 kiểm tra + 250 hạ tầng) | Xanh ≤ 1.760 đ/bài · Vàng 1.761-2.084 đ/bài · Đỏ > 2.084 đ/bài | TỰ TÍNH | Biên lãi gộp và G2 · 2-4 tuần | VÀNG |
 | BÁO SỚM | L3 | Tỷ lệ giáo viên được cấp tài khoản dùng thật | Chưa có số (đo 15/12-29/12/2026) | chưa có mốc | TỰ ĐO | G2 · 4-8 tuần | XÁM |
 | VẬN HÀNH | O1 | Tỷ lệ trung tâm chạy thử chuyển sang ký chính thức | Chưa có số (6 trung tâm pilot chưa hết 90 ngày) | Xanh > 50% · Vàng 35%-50% · Đỏ < 35% | NGÀNH | G1 · 4-12 tuần | XÁM |
 | VẬN HÀNH | O2 | Tỷ lệ bài phải giáo viên chấm lại | Giả định: 15,0% (1.350 / 9.000 bài thật) | Xanh ≤ 12,0% · Vàng 12,1%-17,7% · Đỏ > 17,7% | TỰ TÍNH | L2 · 1-2 tuần | VÀNG |
@@ -39,7 +39,7 @@ Cách làm: [docs/07](../docs/07-tram-5-cong-va-dashboard.md). Đã commit `3-th
 | Ngày 60 | L2 · Chi phí AI mỗi bài chấm | ≤ 1.760 đ/bài | Hóa đơn API nhà cung cấp mô hình và bảng chấm công giáo viên kiểm tra tháng 2 (trên ≥ 10.000 bài thật) | FIX: chuyển toàn bộ chấm bài 24 giờ sang Batch API giảm 50% tiền gọi mô hình và giới hạn prompt ≤ 3.000 token |
 | Ngày 90 | O1 · Tỷ lệ trung tâm chạy thử chuyển sang ký chính thức | ≥ 50% | Hợp đồng trả phí đã ký và sao kê thanh toán kỳ đầu của lô 15-20 trung tâm kết thúc kỳ chạy thử | PIVOT nếu đạt 35%-49% (dừng kênh đối tác, chuyển sang bán trực tiếp nhóm trung tâm lớn ≥ 1.500 bài/tháng); KILL nếu < 35% |
 
-- KILL CRITERIA: Đến ngày 14/03/2027 (hết 90 ngày chạy thử), nếu tỷ lệ trung tâm chạy thử chuyển sang ký chính thức (O1) dưới 35% trên tối thiểu 15 trung tâm hoặc doanh thu ròng bình quân (G1) dưới 3.950.400 đ/trung tâm/tháng, thì dừng dự án ChấmNhanh để giữ phần lớn trong 3 tỷ đồng tiền mặt sẵn có.
+- KILL CRITERIA: Đến ngày 14/03/2027 (hết 90 ngày chạy thử), tại buổi họp cổng có 1 cố vấn ngoài đối chiếu số liệu, nếu tỷ lệ trung tâm chạy thử chuyển sang ký chính thức (O1) dưới 35% trên tối thiểu 15 trung tâm hoặc doanh thu ròng bình quân (G1) dưới 3.950.400 đ/trung tâm/tháng, thì dừng dự án ChấmNhanh để giữ phần lớn trong 3 tỷ đồng tiền mặt sẵn có.
 
 ## Chưa đo được
 
