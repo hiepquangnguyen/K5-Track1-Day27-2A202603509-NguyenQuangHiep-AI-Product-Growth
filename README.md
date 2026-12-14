@@ -114,6 +114,6 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 <!-- Viết ở Trạm 5, sau khi đã tô màu dashboard. Mỗi dòng một câu, có số. -->
 
-- Đèn bật trước: <!-- Điền: id và tên chỉ số, đang bao nhiêu, màu gì (XANH / VÀNG / ĐỎ / XÁM) -->
-- Luật chạy đầu tiên: <!-- Điền: "Luật N", vì số nào trong Khối 2 vượt ngưỡng nào -->
-- Tôi sẽ KHÔNG: <!-- Điền: việc bạn sẽ không làm dù đèn đỏ (vế KHÔNG THÌ của luật đó) -->
+- Đèn bật trước: L1 (Thời gian tới giá trị đầu tiên TTFV), hiện 34 ngày (Giả định tháng 1), màu ĐỎ, vượt ngưỡng 30 ngày dù doanh thu ròng G1 vẫn đang mức xanh 4.792.000 đ.
+- Luật chạy đầu tiên: Luật 1 (⏹), vì L1 giả định tháng 1 là 34 ngày (> 30 ngày) trong 2 tuần liên tiếp trên 6 trung tâm mới (≥ 5 trung tâm), còn G2 ở 10,0% chưa đủ 2 tháng và 15 trung tâm.
+- Tôi sẽ KHÔNG: Không giảm giá gói 3,9 triệu và không tự gia hạn thời gian chạy thử miễn phí cho trung tâm đang kẹt triển khai.
