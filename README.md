@@ -96,10 +96,10 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Bài đã chọn: <!-- Điền: "A · Keeply" / "B · Harbor Docs" / "C · Tổng đài AI đặt vé" / "D · tên sản phẩm của bạn" -->
+- Họ và tên: Nguyễn Quang Hiệp
+- Mã học viên: 2A202603509
+- Lớp: Track 1
+- Bài đã chọn: D · ChấmNhanh
 
 | Trạm | Ở đâu |
 |---|---|
